@@ -14,3 +14,5 @@ coverage.txt
 .chglog/chglog_tmp*.md
 .chglog/CHANGELOG.tpl*.md
 .chglog/config.yml
+config.bat
+node_modules
